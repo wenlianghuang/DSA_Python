@@ -1,0 +1,33 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[[package]]
+name = "binary-tree"
+version = "0.0.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/e7/72/df9f5789b2ef6d6d03c71d87996a92bce87e69c0f005b6ac72b1d3fc92bf/binary_tree-0.0.1.tar.gz", hash = "sha256:2e40f8a2f24dec1fd2ca0788eefc42da2746d97fa7986c6234eff8a550509467", size = 1987, upload-time = "2019-07-15T12:45:54.701Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2a/0c/b80516d7040392dee8a8efc8ab9041f72905f923f6530c52f6028b71487b/binary_tree-0.0.1-py3-none-any.whl", hash = "sha256:41e58423e478bcbcbd3fd70b51b0d2c5f7b782b82e44001b51f6f3164264d857", size = 3657, upload-time = "2019-07-15T12:45:52.327Z" },
+]
+
+[[package]]
+name = "dsa-python"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "binary-tree" },
+    { name = "treenode" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "binary-tree", specifier = ">=0.0.1" },
+    { name = "treenode", specifier = ">=0.1.5" },
+]
+
+[[package]]
+name = "treenode"
+version = "0.1.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/07/18/c238b02764e5b93a6ef55d619d434e60cf3b0af7f169a4848cda48fd0b11/treenode-0.1.5.zip", hash = "sha256:72c4aade2148311db2d9781bed823f1eff62810f0a0e453b9ecf2beb41e1d37f", size = 5984, upload-time = "2013-01-16T03:55:30.924Z" }
